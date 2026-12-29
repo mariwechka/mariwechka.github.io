@@ -1,0 +1,8 @@
+MIRAGE Observatory — independent fictional architecture and digital design concept (2026).
+Architecture, camera scenes and rendering authored for this project in Blender/Cycles. Not a real venue.
+CC0 Poly Haven render resources:
+Sand 01, Rob Tuytel — https://polyhaven.com/a/sand_01
+Quarry 04, Sergej Majboroda — https://polyhaven.com/a/quarry_04
+Qwantani Sunset (Pure Sky) — https://polyhaven.com/a/qwantani_sunset_puresky
+Qwantani Moonrise (Pure Sky) — https://polyhaven.com/a/qwantani_moonrise_puresky
+The star map is illustrative, not astronomical data. Fonts are distributed under attached OFL.txt.
