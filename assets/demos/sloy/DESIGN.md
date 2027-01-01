@@ -1,3 +1,5 @@
 # СЛОЙ · visual brief
 Fictional artisan patisserie, not a real client. A tangible bakery experience, not a generic luxury landing. The brand's visual motif is the fold of laminated dough: cut pastry, layered typography, looping divider and the cardboard box assembled by the customer. Burgundy ink, butter-paper, baked caramel. Big Manrope display type (Russian), IBM Plex Mono for small utility markings only. No gradients, faux awards, invented reviews or real payments. 
 Main journey: home to catalog → select pastry / detail → build six-piece box → cart → local demo order. Separate navigable routes and restored cart on reload. Mobile keeps sticky purchase controls, intentional responsive layout, native scroll and reduced-motion support. 
+
+V2: cinematic three-scene editorial with sticky crossfade and mobile scene navigation; three campaign photographs; interactive flavor recommendation by mood and occasion; tactile gift box wrapping, note and mobile mini tray; pointer depth with reduced-motion fallback. Demo payments only.
